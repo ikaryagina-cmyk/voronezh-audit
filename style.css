@@ -1,0 +1,28 @@
+/* Квиз, плиз! — Audit portal / editorial theme */
+:root{--cream:#f8f7f1;--ink:#292929;--pink:#f34a9c;--yellow:#d1fa62;--purple:#f34a9c;--orange:#d1fa62}
+body{background:var(--cream);color:var(--ink);font-family:Gilroy,system-ui,sans-serif}
+#city-tabs{justify-content:center;padding:20px 5vw;border-bottom:1px solid var(--ink);background:var(--cream);gap:10px}
+#city-tabs button{border:1px solid var(--ink);background:transparent;color:var(--ink);padding:10px 22px;font-weight:800}
+#city-tabs button.active{background:var(--yellow);color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+header{background:var(--cream);color:var(--ink);text-align:left;border-radius:0;padding:clamp(40px,7vw,90px) max(6vw,20px) 65px;min-height:310px}
+header>b{background:transparent;padding:0;border-radius:0;font-size:clamp(13px,2vw,20px);letter-spacing:.04em;color:var(--ink);font-weight:900}
+header h1{color:var(--ink);font-size:clamp(48px,10vw,130px);text-transform:uppercase;letter-spacing:-.065em;line-height:.91;transform:none;max-width:1000px;margin:35px 0 24px;font-weight:900;overflow-wrap:anywhere}
+header>div{font-weight:800;text-transform:uppercase;max-width:850px;line-height:1.15;border-left:12px solid var(--pink);padding-left:16px}
+header:before{content:'2026';font-size:clamp(80px,17vw,240px);color:transparent;-webkit-text-stroke:1px #29292930;left:auto;right:2vw;top:0;transform:rotate(-8deg)}
+header:after{content:'✳';color:var(--pink);font-size:clamp(70px,12vw,170px);right:4vw;bottom:-35px;transform:rotate(12deg)}
+.ribbon{margin:0;height:68px}.ribbon svg{height:68px}.ribbon.secondary{height:68px;margin:0}.ribbon use{stroke:var(--yellow)}
+nav{background:var(--ink);color:var(--cream);border-radius:0;box-shadow:none;padding:16px 5vw}nav a:hover{color:var(--yellow)}
+main{max-width:none;padding:0}main section{margin:0;padding:clamp(36px,6vw,80px) max(6vw,calc((100vw - 1150px)/2));scroll-margin-top:65px}
+main section:nth-of-type(3n+1){background:var(--ink);color:var(--cream)}main section:nth-of-type(3n+2){background:var(--cream);color:var(--ink)}main section:nth-of-type(3n){background:var(--pink);color:var(--ink)}
+h2{font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:1.02;margin:0 0 30px;font-size:clamp(32px,5.5vw,65px)}
+main section:nth-of-type(3n+1) h2{color:var(--cream)}main section:nth-of-type(3n+1) h2:first-letter{color:var(--yellow)}
+h3{font-weight:900}.grid{gap:18px}.tile,.panel{border:1px solid var(--ink);border-radius:20px;box-shadow:none;color:var(--ink);background:var(--cream)}
+.tile:nth-child(4n+1){background:var(--cream)}.tile:nth-child(4n+2){background:var(--yellow)}.tile:nth-child(4n+3){background:var(--pink)}.tile:nth-child(4n+4){background:var(--cream)}.tile strong{font-weight:900}.tile small{font-weight:700}.lime{background:var(--yellow)!important;color:var(--ink)}
+main section:nth-of-type(3n+1)>.muted,main section:nth-of-type(3n+1)>small{color:#eee}
+th{background:var(--yellow);color:var(--ink)}td,th{border-color:#29292922}button{border:1px solid var(--ink);background:var(--cream);color:var(--ink)}button.active{background:var(--ink);color:var(--cream)}input[type=range]{accent-color:#d72580}
+.panel svg rect[fill="#a28bc9"]{fill:#a8ce37}.panel svg rect[fill="#d95778"]{fill:#e52d86}
+footer{background:var(--ink);color:var(--cream);border-radius:0;border-top:8px solid var(--yellow)}footer small{color:var(--cream)}
+#audit-gate{background:var(--ink);color:var(--ink)}#audit-gate form{background:var(--cream);box-shadow:10px 10px 0 var(--pink);border-radius:24px}#audit-gate button{background:var(--yellow);border-color:var(--ink)}#audit-gate h1{text-transform:uppercase}#audit-gate .gate-brand{color:var(--ink)}#audit-gate input{border-color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink)}
+@media(max-width:600px){header{min-height:0;padding:40px 20px 55px}header h1{font-size:clamp(42px,10vw,64px)}header>div{font-size:18px!important}#city-tabs{padding:12px 8px;gap:6px}#city-tabs button{font-size:12px;padding:8px 10px}main section{padding:38px 16px}#start .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.tile{padding:14px}.tile strong{overflow-wrap:anywhere}#start .tile{transform:none!important}.ribbon,.ribbon svg{height:50px}}
+@media print{main section{background:white!important;color:black!important;padding:20px}main section h2{color:black!important}header{background:white}#city-tabs{display:none}}
